@@ -1,0 +1,13 @@
+{
+  "name": "MYRA AI",
+  "short_name": "MYRA",
+  "id": "/MYRA-AI/",
+  "description": "MYRA AI - Your Smart Personal AI Assistant",
+  "start_url": "/MYRA-AI/",
+  "scope": "/MYRA-AI/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6c35de",
+  "orientation": "any",
+  "lang": "en"
+}
